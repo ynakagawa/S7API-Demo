@@ -2,6 +2,15 @@
 
 A Java client application for interacting with Adobe Scene7 Image Production System (IPS) API. This project provides a command-line tool to list and search assets from your Scene7 instance.
 
+##WSDL Information
+
+You can find all of the WSDL endpoints here:  https://experienceleague.adobe.com/en/docs/dynamic-media-developer-resources/image-production-api/c-wsdl-versions#concept-aff3e13f3b59486882260b5f2e962226
+
+if you need help compiling a new WSDK Java stub, please look at this sample 
+
+https://github.com/ynakagawa/S7API
+
+
 ## Features
 
 - Connect to Adobe Scene7 IPS API
