@@ -2,12 +2,25 @@
 
 A Java client application for interacting with Adobe Scene7 Image Production System (IPS) API. This project provides a command-line tool to list and search assets from your Scene7 instance.
 
-##WSDL Information
+## Documentation
 
-You can find all of the WSDL endpoints here:  https://experienceleague.adobe.com/en/docs/dynamic-media-developer-resources/image-production-api/c-wsdl-versions#concept-aff3e13f3b59486882260b5f2e962226
+API Documentation can be found [here](https://experienceleague.adobe.com/en/docs/dynamic-media-developer-resources/image-production-api/operation-methods/operation-parameters/c-methods)
+
+
+| API Release Version | WSDL File | Namespace URI |
+|---------------------|-----------|---------------|
+| 6.8/2014R1 | IpsApi-2014-04-03.wsdl | http://www.scene7.com/IpsApi/xsd/2014-04-03 |
+| 6.6/2013R1 | IpsApi-2013-02-15.wsdl | http://www.scene7.com/IpsApi/xsd/2013-02-15 |
+| 6.0/2012R1 | IpsApi-2012-02-14.wsdl | http://www.scene7.com/IpsApi/xsd/2012-02-14 |
+| 4.5 | IpsApi-2010-01-31.wsdl | http://www.scene7.com/IpsApi/xsd/2010-01-31 |
+| 4.4 | IpsApi-2009-07-31.wsdl | http://www.scene7.com/IpsApi/xsd/2009-07-31 |
+| 4.2 | IpsApi-2008-09-10.wsdl | http://www.scene7.com/IpsApi/xsd/2008-09-10 |
+| 4.0 | IpsApi-2008-01-15.wsdl | http://www.scene7.com/IpsApi/xsd/2008-01-15 |
+| Pre-4.0 | IpsApi.wsdl | http://www.scene7.com/IpsApi/xsd |
+
+Supported WSDLs can be found [here](https://experienceleague.adobe.com/en/docs/dynamic-media-developer-resources/image-production-api/c-wsdl-versions#concept-aff3e13f3b59486882260b5f2e962226)
 
 if you need help compiling a new WSDK Java stub, please look at this sample 
-
 https://github.com/ynakagawa/S7API
 
 
